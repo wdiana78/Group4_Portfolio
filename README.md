@@ -1,16 +1,26 @@
-# React + Vite
+# Group 4 Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is Diana Wanjiku Mwangi’s fork of the [team repository](https://github.com/Macrinejangu/Group4_Portfolio).
 
-Currently, two official plugins are available:
+A team portfolio built during software development training at Moringa School. The site introduces the team, presents group projects and profiles, and provides a contact page.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[View the team portfolio](https://group4-portfolio.vercel.app/)
 
-## React Compiler
+![Group 4 Portfolio homepage with navigation to the team, profile, projects and contact pages](docs/screenshots/homepage.jpg)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run locally
 
-## Expanding the ESLint configuration
+Use Node.js 24 with the checked-in dependencies.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+git clone https://github.com/wdiana78/Group4_Portfolio.git
+cd Group4_Portfolio
+npm ci
+npm run dev
+```
+
+Use the Vite development URL to browse the site. Run `npm run lint` for lint checks and `npm run build` to create the production bundle. The React and Vite project uses React Router and CSS and does not require a backend for local preview.
+
+## Contributions
+
+The team developed the site collaboratively. Diana Wanjiku Mwangi contributed to the About, Profile and Contact pages and refined the Home and Projects interface. The [original repository's contributor history](https://github.com/Macrinejangu/Group4_Portfolio/graphs/contributors) records the team’s individual work.
